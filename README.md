@@ -1,82 +1,51 @@
+<h1 align="center">Hi 👋, I'm Sahadat Hussain</h1>
 
+<h3 align="center">Frontend Web Developer | React.js | Next.js Learner</h3>
 
+---
 
+## 🚀 About Me
+- 💻 I am a passionate Frontend Developer
+- 🌱 Currently learning Next.js, Node.js, MongoDB
+- 🔭 I am building real-world projects
+- 🎯 Goal: Become a Full Stack Developer
+- 📍 From Bangladesh 🇧🇩
 
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-</h1>
+---
 
+## 🛠️ Tech Stack
+- HTML
+- CSS
+- JavaScript
+- React.js
+- Next.js (learning)
+- Tailwind CSS
+- Git & GitHub
 
-<div align="center">
-  <strong>Frontend Web Developer 👋 | Expert in JavaScript, React.js, Next.js, Tailwindcss|</strong>
-</div>
-<br/>
-<div align="center">
- 🌐 Connect with Me
+---
 
-<p>
-  <a href="https://linkedin.com/in/abubakkarsiddik07">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" />
-  </a>
-  
-  <a href="https://app.daily.dev/abubakkarsiddik123">
-    <img src="https://img.shields.io/badge/Daily.dev-black?style=for-the-badge&logo=devdotto" />
-  </a>
-  
-  <a href="https://abubakkarsiddik123.github.io/my-website-code/">
-    <img src="https://img.shields.io/badge/Website-green?style=for-the-badge&logo=google-chrome" />
-  </a>
-  
-  <a href="https://www.facebook.com/share/1CdpRF4gDj/">
-    <img src="https://img.shields.io/badge/Facebook-blue?style=for-the-badge&logo=facebook" />
-  </a>
+## 📊 GitHub Stats
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=sahadathussain12&show_icons=true&theme=radical" />
 </p>
-</div>
-<hr/>
-<img align="right" height="250" width="365" alt="" src="10_coding_dribbble.gif" />
 
-### Talking about Personal Stuff:
+---
 
-- 🛠 &nbsp; I’m currently working with <strong>JavaScript, React,Node.js,Tailwind CSS</strong>
-- 🚀 &nbsp; I’m currently exploring <strong>Golang, Blockchain, Rust, Solidity, Solana.</strong>
-- 📫 &nbsp; Reach me out: <strong>abubakkar872884@gmail.com</strong>
+## 🔥 Most Used Languages
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sahadathussain12&layout=compact&theme=radical" />
+</p>
 
-### My Absolute Favorites:
-- 💻 &nbsp; I love exploring new technologies and building cool stuff.
-- 🍕 &nbsp; Meetups & Tech Events & Hackathons.
+---
 
-<hr/>
+## 📫 Connect with Me
+<p align="center">
+<a href="https://www.linkedin.com/in/sahadat-hussain12">
+<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+</p>
 
-<h2 align="center">🔥 Languages & Frameworks & Tools 🔥</h2>
-
-<div align="center">
-  <code><img title="Javascript" height="25" src="images/javascript.svg"></code>
-  <code><img title="Problem Solving" height="25" src="images/problemSolving.png"></code>
-  <code><img title="HTML5" height="25" src="images/html5.svg"></code>
-  <code><img title="CSS" height="25" src="images/css.svg"></code>
-  <code><img title="React" height="25" src="images/react-original.svg"></code>
-  <code><img title="Redux" height="25" src="images/redux.svg"></code>
-  <code><img title="Git" height="25" src="images/git-original.svg"></code>
-  <code><img title="Visual Studio Code" height="25" src="images/vscode.png"></code>
-  <code><img title="Microsoft Visual Studio" height="25" src="images/visualstudio.png"></code>
-  <code><img title="JQuery" height="25" src="images/jquery-original.svg"></code>
-  <code><img title="JSON" height="25" src="images/json.svg"></code>
-  <code><img title="GitHub" height="25" src="images/github.svg"></code>
-</div>
-
-<br/>
-
-```javascript
-const abuBakkar = {
-  pronouns: "he/him",
-  code: ["JavaScript","HTML", "CSS", "Tailwind CSS"],
-  tools: ["React", "Next", "Node.js",],
-  architecture: ["microservices", "event-driven", "design system pattern"],
-  techCommunities: {
-    coorganizer: "Moulvibazar-Polytechnic-institute",
-    speaker: "Computer Science & Technology",
-    mentor: "Web Developer"
-  },
-  challenge: "I am doing the #100DaysOfCode challenge focused on React and JavaScript"
-}
-```
+<a href="https://github.com/sahadathussain12">
+<img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github"/>
+</a>
+</p>
