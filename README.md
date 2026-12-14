@@ -58,8 +58,6 @@ A meal accounting app for messes: members, daily meals, bazar expenses, deposits
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sahadathussain12/sahadathussain12/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
-
 *Thanks for visiting my profile!*
 
 </div>
