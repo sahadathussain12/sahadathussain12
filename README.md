@@ -10,7 +10,9 @@
 
 ## About Me
 
-I'm a **MERN Stack Developer** and Computer Science & Technology student from Bangladesh. I build real-world web applications with Next.js, React, Node.js and MongoDB — from authentication and dashboards to payments and deployment.
+I'm a **MERN Stack & Next.js Developer** from Bangladesh and a Computer Science & Technology diploma student. I build responsive business websites, e-commerce sites and full-stack web applications with React, Next.js, Node.js, Express, MongoDB and Tailwind CSS — from authentication and dashboards to payments and deployment.
+
+**Available for remote freelance work:** business websites, landing pages, dashboards, full-stack apps, and React/Next.js bug fixing.
 
 - 🔭 Currently building **Mess Meal** — a meal, bazar and deposit accounting app for messes
 - 🌱 Learning TypeScript, backend development and AI tools, step by step
@@ -21,6 +23,7 @@ I'm a **MERN Stack Developer** and Computer Science & Technology student from Ba
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sahadat-hussain12)
 [![Portfolio](https://img.shields.io/badge/Portfolio-6d28d9?style=for-the-badge&logo=vercel&logoColor=white)](https://protfulliyo.vercel.app)
+[![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/sahadat_12)
 
 ## Technology Stack
 
@@ -43,9 +46,24 @@ A full-stack art marketplace with artist and user dashboards, artwork management
 ### 🍚 Mess Meal — মেসের খাবার হিসাব
 A meal accounting app for messes: members, daily meals, bazar expenses, deposits, meal-rate calculation and per-member balance.
 
+- **Live:** https://mess-mell.vercel.app
 - **Client:** https://github.com/sahadathussain12/mess-mell
 - **Server:** https://github.com/sahadathussain12/mess-mell-server
 - **Stack:** Next.js · TypeScript · Express · MongoDB · Better Auth
+
+### 🌞 SunCart — Summer Essentials Store
+An e-commerce website for summer products with product browsing, product details and secure authentication.
+
+- **Live:** https://suncart-kuxb.vercel.app
+- **Repo:** https://github.com/sahadathussain12/suncart
+- **Stack:** Next.js · React · Tailwind CSS · Better Auth · MongoDB
+
+### 👨‍🏫 MediQueue — Find the Right Tutor
+A tutor-finding and booking platform where students browse tutors, view tutor details and book available sessions.
+
+- **Live:** https://mediqueue-dusky.vercel.app
+- **Repo:** https://github.com/sahadathussain12/MediQueue
+- **Stack:** Next.js · React · Express · MongoDB · Better Auth
 
 ## GitHub Stats
 
